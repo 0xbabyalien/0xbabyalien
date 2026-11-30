@@ -97,26 +97,26 @@
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            5.5833% {
+            5.3250% {
                 stroke-dasharray:
-                    161.84 502.65;
+                    153.27 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            9.2000% {
+            8.5800% {
                 stroke-dasharray:
-                    161.84 502.65;
+                    153.27 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            12.3000% {
+            11.3700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -161.84;
+                stroke-dashoffset: -153.27;
                 opacity: 1;
             }
-            12.4000%, 100% {
+            11.4700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -125,43 +125,43 @@
 
         @keyframes text-fade-0 {
             0%, 3.0000% { opacity: 0; }
-            5.5833%, 9.2000% { opacity: 1; }
-            12.3000%, 100% { opacity: 0; }
+            5.3250%, 8.5800% { opacity: 1; }
+            11.3700%, 100% { opacity: 0; }
         }
         
         @keyframes wipe-pie-1 {
-            0%, 13.3333% {
+            0%, 12.3000% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
             }
-            13.4333% {
+            12.4000% {
                 opacity: 1;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            15.9167% {
+            14.6250% {
                 stroke-dasharray:
-                    160.34 502.65;
+                    150.27 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            19.5333% {
+            17.8800% {
                 stroke-dasharray:
-                    160.34 502.65;
+                    150.27 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            22.6333% {
+            20.6700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -160.34;
+                stroke-dashoffset: -150.27;
                 opacity: 1;
             }
-            22.7333%, 100% {
+            20.7700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -169,44 +169,44 @@
         }
 
         @keyframes text-fade-1 {
-            0%, 13.3333% { opacity: 0; }
-            15.9167%, 19.5333% { opacity: 1; }
-            22.6333%, 100% { opacity: 0; }
+            0%, 12.3000% { opacity: 0; }
+            14.6250%, 17.8800% { opacity: 1; }
+            20.6700%, 100% { opacity: 0; }
         }
         
         @keyframes wipe-pie-2 {
-            0%, 23.6667% {
+            0%, 21.6000% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
             }
-            23.7667% {
+            21.7000% {
                 opacity: 1;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            26.2500% {
+            23.9250% {
                 stroke-dasharray:
-                    95.13 502.65;
+                    104.71 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            29.8667% {
+            27.1800% {
                 stroke-dasharray:
-                    95.13 502.65;
+                    104.71 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            32.9667% {
+            29.9700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -95.13;
+                stroke-dashoffset: -104.71;
                 opacity: 1;
             }
-            33.0667%, 100% {
+            30.0700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -214,44 +214,44 @@
         }
 
         @keyframes text-fade-2 {
-            0%, 23.6667% { opacity: 0; }
-            26.2500%, 29.8667% { opacity: 1; }
-            32.9667%, 100% { opacity: 0; }
+            0%, 21.6000% { opacity: 0; }
+            23.9250%, 27.1800% { opacity: 1; }
+            29.9700%, 100% { opacity: 0; }
         }
         
         @keyframes wipe-pie-3 {
-            0%, 34.0000% {
+            0%, 30.9000% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
             }
-            34.1000% {
+            31.0000% {
                 opacity: 1;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            36.5833% {
+            33.2250% {
                 stroke-dasharray:
-                    40.41 502.65;
+                    40.78 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            40.2000% {
+            36.4800% {
                 stroke-dasharray:
-                    40.41 502.65;
+                    40.78 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            43.3000% {
+            39.2700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -40.41;
+                stroke-dashoffset: -40.78;
                 opacity: 1;
             }
-            43.4000%, 100% {
+            39.3700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -259,44 +259,44 @@
         }
 
         @keyframes text-fade-3 {
-            0%, 34.0000% { opacity: 0; }
-            36.5833%, 40.2000% { opacity: 1; }
-            43.3000%, 100% { opacity: 0; }
+            0%, 30.9000% { opacity: 0; }
+            33.2250%, 36.4800% { opacity: 1; }
+            39.2700%, 100% { opacity: 0; }
         }
         
         @keyframes wipe-pie-4 {
-            0%, 44.3333% {
+            0%, 40.2000% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
             }
-            44.4333% {
+            40.3000% {
                 opacity: 1;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            46.9167% {
+            42.5250% {
                 stroke-dasharray:
-                    20.57 502.65;
+                    26.82 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            50.5333% {
+            45.7800% {
                 stroke-dasharray:
-                    20.57 502.65;
+                    26.82 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            53.6333% {
+            48.5700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -20.57;
+                stroke-dashoffset: -26.82;
                 opacity: 1;
             }
-            53.7333%, 100% {
+            48.6700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -304,44 +304,44 @@
         }
 
         @keyframes text-fade-4 {
-            0%, 44.3333% { opacity: 0; }
-            46.9167%, 50.5333% { opacity: 1; }
-            53.6333%, 100% { opacity: 0; }
+            0%, 40.2000% { opacity: 0; }
+            42.5250%, 45.7800% { opacity: 1; }
+            48.5700%, 100% { opacity: 0; }
         }
         
         @keyframes wipe-pie-5 {
-            0%, 54.6667% {
+            0%, 49.5000% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
             }
-            54.7667% {
+            49.6000% {
                 opacity: 1;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            57.2500% {
+            51.8250% {
                 stroke-dasharray:
-                    20.12 502.65;
+                    19.33 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            60.8667% {
+            55.0800% {
                 stroke-dasharray:
-                    20.12 502.65;
+                    19.33 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            63.9667% {
+            57.8700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -20.12;
+                stroke-dashoffset: -19.33;
                 opacity: 1;
             }
-            64.0667%, 100% {
+            57.9700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -349,44 +349,44 @@
         }
 
         @keyframes text-fade-5 {
-            0%, 54.6667% { opacity: 0; }
-            57.2500%, 60.8667% { opacity: 1; }
-            63.9667%, 100% { opacity: 0; }
+            0%, 49.5000% { opacity: 0; }
+            51.8250%, 55.0800% { opacity: 1; }
+            57.8700%, 100% { opacity: 0; }
         }
         
         @keyframes wipe-pie-6 {
-            0%, 65.0000% {
+            0%, 58.8000% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
             }
-            65.1000% {
+            58.9000% {
                 opacity: 1;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            67.5833% {
+            61.1250% {
                 stroke-dasharray:
-                    3.58 502.65;
+                    3.51 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            71.2000% {
+            64.3800% {
                 stroke-dasharray:
-                    3.58 502.65;
+                    3.51 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            74.3000% {
+            67.1700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -3.58;
+                stroke-dashoffset: -3.51;
                 opacity: 1;
             }
-            74.4000%, 100% {
+            67.2700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -394,44 +394,44 @@
         }
 
         @keyframes text-fade-6 {
-            0%, 65.0000% { opacity: 0; }
-            67.5833%, 71.2000% { opacity: 1; }
-            74.3000%, 100% { opacity: 0; }
+            0%, 58.8000% { opacity: 0; }
+            61.1250%, 64.3800% { opacity: 1; }
+            67.1700%, 100% { opacity: 0; }
         }
         
         @keyframes wipe-pie-7 {
-            0%, 75.3333% {
+            0%, 68.1000% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
             }
-            75.4333% {
+            68.2000% {
                 opacity: 1;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            77.9167% {
+            70.4250% {
                 stroke-dasharray:
-                    0.39 502.65;
+                    3.33 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            81.5333% {
+            73.6800% {
                 stroke-dasharray:
-                    0.39 502.65;
+                    3.33 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            84.6333% {
+            76.4700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -0.39;
+                stroke-dashoffset: -3.33;
                 opacity: 1;
             }
-            84.7333%, 100% {
+            76.5700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -439,44 +439,44 @@
         }
 
         @keyframes text-fade-7 {
-            0%, 75.3333% { opacity: 0; }
-            77.9167%, 81.5333% { opacity: 1; }
-            84.6333%, 100% { opacity: 0; }
+            0%, 68.1000% { opacity: 0; }
+            70.4250%, 73.6800% { opacity: 1; }
+            76.4700%, 100% { opacity: 0; }
         }
         
         @keyframes wipe-pie-8 {
-            0%, 85.6667% {
+            0%, 77.4000% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
             }
-            85.7667% {
+            77.5000% {
                 opacity: 1;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            88.2500% {
+            79.7250% {
                 stroke-dasharray:
-                    0.28 502.65;
+                    0.36 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
             }
-            91.8667% {
+            82.9800% {
                 stroke-dasharray:
-                    0.28 502.65;
+                    0.36 502.65;
                 stroke-dashoffset: 0;
                 opacity: 1;
                 animation-timing-function:
                     cubic-bezier(0.4, 0, 0.2, 1);
             }
-            94.9667% {
+            85.7700% {
                 stroke-dasharray: 0 502.65;
-                stroke-dashoffset: -0.28;
+                stroke-dashoffset: -0.36;
                 opacity: 1;
             }
-            95.0667%, 100% {
+            85.8700%, 100% {
                 opacity: 0;
                 stroke-dasharray: 0 502.65;
                 stroke-dashoffset: 0;
@@ -484,9 +484,54 @@
         }
 
         @keyframes text-fade-8 {
-            0%, 85.6667% { opacity: 0; }
-            88.2500%, 91.8667% { opacity: 1; }
-            94.9667%, 100% { opacity: 0; }
+            0%, 77.4000% { opacity: 0; }
+            79.7250%, 82.9800% { opacity: 1; }
+            85.7700%, 100% { opacity: 0; }
+        }
+        
+        @keyframes wipe-pie-9 {
+            0%, 86.7000% {
+                opacity: 0;
+                stroke-dasharray: 0 502.65;
+                stroke-dashoffset: 0;
+            }
+            86.8000% {
+                opacity: 1;
+                stroke-dasharray: 0 502.65;
+                stroke-dashoffset: 0;
+                animation-timing-function:
+                    cubic-bezier(0.4, 0, 0.2, 1);
+            }
+            89.0250% {
+                stroke-dasharray:
+                    0.26 502.65;
+                stroke-dashoffset: 0;
+                opacity: 1;
+            }
+            92.2800% {
+                stroke-dasharray:
+                    0.26 502.65;
+                stroke-dashoffset: 0;
+                opacity: 1;
+                animation-timing-function:
+                    cubic-bezier(0.4, 0, 0.2, 1);
+            }
+            95.0700% {
+                stroke-dasharray: 0 502.65;
+                stroke-dashoffset: -0.26;
+                opacity: 1;
+            }
+            95.1700%, 100% {
+                opacity: 0;
+                stroke-dasharray: 0 502.65;
+                stroke-dashoffset: 0;
+            }
+        }
+
+        @keyframes text-fade-9 {
+            0%, 86.7000% { opacity: 0; }
+            89.0250%, 92.2800% { opacity: 1; }
+            95.0700%, 100% { opacity: 0; }
         }
         
     </style>
@@ -510,7 +555,7 @@
                 stroke="#3178c6"
                 stroke-width="4"
                 stroke-dasharray="
-                    319.68
+                    302.54
                     1005.31
                 "
                 stroke-dashoffset="-0.00"
@@ -530,12 +575,12 @@
             />
 
             <text
-                x="334.76"
-                y="196.94"
+                x="331.80"
+                y="192.48"
                 class="pie-text"
                 fill="#ffffff"
                 style="animation: text-fade-0 8.0s infinite;"
-            >32.2%</text>
+            >30.5%</text>
         </g>
         
         <g class="chart-item">
@@ -547,10 +592,10 @@
                 stroke="#e34c26"
                 stroke-width="4"
                 stroke-dasharray="
-                    316.68
+                    296.55
                     1005.31
                 "
-                stroke-dashoffset="-323.68"
+                stroke-dashoffset="-306.54"
                 class="ring"
             />
 
@@ -561,18 +606,18 @@
                 stroke="#e34c26"
                 class="inner-pie"
                 style="
-                    transform: rotate(25.9083deg);
+                    transform: rotate(19.7729deg);
                     animation: wipe-pie-1 8.0s infinite;
                 "
             />
 
             <text
-                x="261.62"
-                y="349.32"
+                x="278.26"
+                y="345.92"
                 class="pie-text"
                 fill="#ffffff"
                 style="animation: text-fade-1 8.0s infinite;"
-            >31.9%</text>
+            >29.9%</text>
         </g>
         
         <g class="chart-item">
@@ -584,10 +629,10 @@
                 stroke="#f1e05a"
                 stroke-width="4"
                 stroke-dasharray="
-                    186.25
+                    205.43
                     1005.31
                 "
-                stroke-dashoffset="-644.36"
+                stroke-dashoffset="-607.09"
                 class="ring"
             />
 
@@ -598,18 +643,18 @@
                 stroke="#f1e05a"
                 class="inner-pie"
                 style="
-                    transform: rotate(140.7428deg);
+                    transform: rotate(127.3988deg);
                     animation: wipe-pie-2 8.0s infinite;
                 "
             />
 
             <text
-                x="150.41"
-                y="259.05"
+                x="153.45"
+                y="276.06"
                 class="pie-text"
                 fill="#ffffff"
                 style="animation: text-fade-2 8.0s infinite;"
-            >18.9%</text>
+            >20.8%</text>
         </g>
         
         <g class="chart-item">
@@ -621,10 +666,10 @@
                 stroke="#a371f7"
                 stroke-width="4"
                 stroke-dasharray="
-                    76.81
+                    77.56
                     1005.31
                 "
-                stroke-dashoffset="-834.61"
+                stroke-dashoffset="-816.52"
                 class="ring"
             />
 
@@ -635,18 +680,18 @@
                 stroke="#a371f7"
                 class="inner-pie"
                 style="
-                    transform: rotate(208.8725deg);
+                    transform: rotate(202.3939deg);
                     animation: wipe-pie-3 8.0s infinite;
                 "
             />
 
             <text
-                x="177.27"
-                y="181.36"
+                x="170.13"
+                y="189.82"
                 class="pie-text"
                 fill="#ffffff"
                 style="animation: text-fade-3 8.0s infinite;"
-            >8.0%</text>
+            >8.1%</text>
         </g>
         
         <g class="chart-item">
@@ -655,13 +700,13 @@
                 cy="250"
                 r="160"
                 fill="transparent"
-                stroke="#58a6ff"
+                stroke="#f34b7d"
                 stroke-width="4"
                 stroke-dasharray="
-                    37.14
+                    49.65
                     1005.31
                 "
-                stroke-dashoffset="-915.42"
+                stroke-dashoffset="-898.08"
                 class="ring"
             />
 
@@ -669,21 +714,21 @@
                 cx="250"
                 cy="250"
                 r="80"
-                stroke="#58a6ff"
+                stroke="#f34b7d"
                 class="inner-pie"
                 style="
-                    transform: rotate(237.8116deg);
+                    transform: rotate(231.6021deg);
                     animation: wipe-pie-4 8.0s infinite;
                 "
             />
 
             <text
-                x="208.02"
-                y="159.24"
+                x="201.84"
+                y="162.36"
                 class="pie-text"
                 fill="#ffffff"
                 style="animation: text-fade-4 8.0s infinite;"
-            >4.1%</text>
+            >5.3%</text>
         </g>
         
         <g class="chart-item">
@@ -692,13 +737,13 @@
                 cy="250"
                 r="160"
                 fill="transparent"
-                stroke="#f34b7d"
+                stroke="#58a6ff"
                 stroke-width="4"
                 stroke-dasharray="
-                    36.25
+                    34.67
                     1005.31
                 "
-                stroke-dashoffset="-956.57"
+                stroke-dashoffset="-951.73"
                 class="ring"
             />
 
@@ -706,21 +751,58 @@
                 cx="250"
                 cy="250"
                 r="80"
-                stroke="#f34b7d"
+                stroke="#58a6ff"
                 class="inner-pie"
                 style="
-                    transform: rotate(252.5451deg);
+                    transform: rotate(250.8140deg);
                     animation: wipe-pie-5 8.0s infinite;
                 "
             />
 
             <text
-                x="232.21"
-                y="151.60"
+                x="228.76"
+                y="152.28"
                 class="pie-text"
                 fill="#ffffff"
                 style="animation: text-fade-5 8.0s infinite;"
-            >4.0%</text>
+            >3.8%</text>
+        </g>
+        
+        <g class="chart-item">
+            <circle
+                cx="250"
+                cy="250"
+                r="160"
+                fill="transparent"
+                stroke="#654FF0"
+                stroke-width="4"
+                stroke-dasharray="
+                    3.02
+                    1005.31
+                "
+                stroke-dashoffset="-990.40"
+                class="ring"
+            />
+
+            <circle
+                cx="250"
+                cy="250"
+                r="80"
+                stroke="#654FF0"
+                class="inner-pie"
+                style="
+                    transform: rotate(264.6610deg);
+                    animation: wipe-pie-6 8.0s infinite;
+                "
+            />
+
+            <text
+                x="242.88"
+                y="150.25"
+                class="pie-text"
+                fill="#ffffff"
+                style="animation: text-fade-6 8.0s infinite;"
+            >0.7%</text>
         </g>
         
         <g class="chart-item">
@@ -732,10 +814,10 @@
                 stroke="#89e051"
                 stroke-width="4"
                 stroke-dasharray="
-                    3.16
+                    2.65
                     1005.31
                 "
-                stroke-dashoffset="-996.81"
+                stroke-dashoffset="-997.42"
                 class="ring"
             />
 
@@ -746,17 +828,17 @@
                 stroke="#89e051"
                 class="inner-pie"
                 style="
-                    transform: rotate(266.9569deg);
-                    animation: wipe-pie-6 8.0s infinite;
+                    transform: rotate(267.1749deg);
+                    animation: wipe-pie-7 8.0s infinite;
                 "
             />
 
             <text
-                x="246.93"
-                y="150.05"
+                x="247.15"
+                y="150.04"
                 class="pie-text"
                 fill="#ffffff"
-                style="animation: text-fade-6 8.0s infinite;"
+                style="animation: text-fade-7 8.0s infinite;"
             >0.7%</text>
         </g>
         
@@ -772,7 +854,7 @@
                     0.10
                     1005.31
                 "
-                stroke-dashoffset="-1003.98"
+                stroke-dashoffset="-1004.07"
                 class="ring"
             />
 
@@ -783,17 +865,17 @@
                 stroke="#178600"
                 class="inner-pie"
                 style="
-                    transform: rotate(269.5227deg);
-                    animation: wipe-pie-7 8.0s infinite;
+                    transform: rotate(269.5569deg);
+                    animation: wipe-pie-8 8.0s infinite;
                 "
             />
 
             <text
-                x="249.41"
+                x="249.45"
                 y="150.00"
                 class="pie-text"
                 fill="#ffffff"
-                style="animation: text-fade-7 8.0s infinite;"
+                style="animation: text-fade-8 8.0s infinite;"
             >0.1%</text>
         </g>
         
@@ -809,7 +891,7 @@
                     0.10
                     1005.31
                 "
-                stroke-dashoffset="-1004.75"
+                stroke-dashoffset="-1004.79"
                 class="ring"
             />
 
@@ -820,17 +902,17 @@
                 stroke="#d29922"
                 class="inner-pie"
                 style="
-                    transform: rotate(269.7989deg);
-                    animation: wipe-pie-8 8.0s infinite;
+                    transform: rotate(269.8133deg);
+                    animation: wipe-pie-9 8.0s infinite;
                 "
             />
 
             <text
-                x="249.82"
+                x="249.84"
                 y="150.00"
                 class="pie-text"
                 fill="#ffffff"
-                style="animation: text-fade-8 8.0s infinite;"
+                style="animation: text-fade-9 8.0s infinite;"
             >0.1%</text>
         </g>
         
@@ -854,7 +936,7 @@
                 fill="#f0f6fc"
                 font-size="13"
                 font-family="sans-serif"
-            >TypeScript · 32.2%</text>
+            >TypeScript · 30.5%</text>
         </g>
         
         <g class="legend-item"
@@ -873,7 +955,7 @@
                 fill="#f0f6fc"
                 font-size="13"
                 font-family="sans-serif"
-            >HTML · 31.9%</text>
+            >HTML · 29.9%</text>
         </g>
         
         <g class="legend-item"
@@ -892,7 +974,7 @@
                 fill="#f0f6fc"
                 font-size="13"
                 font-family="sans-serif"
-            >JavaScript · 18.9%</text>
+            >JavaScript · 20.8%</text>
         </g>
         
         <g class="legend-item"
@@ -911,30 +993,11 @@
                 fill="#f0f6fc"
                 font-size="13"
                 font-family="sans-serif"
-            >CSS · 8.0%</text>
+            >CSS · 8.1%</text>
         </g>
         
         <g class="legend-item"
            transform="translate(520, 250)">
-            <rect
-                x="0"
-                y="-10"
-                width="14"
-                height="14"
-                rx="3"
-                fill="#58a6ff"
-            />
-            <text
-                x="24"
-                y="2"
-                fill="#f0f6fc"
-                font-size="13"
-                font-family="sans-serif"
-            >Python · 4.1%</text>
-        </g>
-        
-        <g class="legend-item"
-           transform="translate(520, 280)">
             <rect
                 x="0"
                 y="-10"
@@ -949,11 +1012,49 @@
                 fill="#f0f6fc"
                 font-size="13"
                 font-family="sans-serif"
-            >C++ · 4.0%</text>
+            >C++ · 5.3%</text>
+        </g>
+        
+        <g class="legend-item"
+           transform="translate(520, 280)">
+            <rect
+                x="0"
+                y="-10"
+                width="14"
+                height="14"
+                rx="3"
+                fill="#58a6ff"
+            />
+            <text
+                x="24"
+                y="2"
+                fill="#f0f6fc"
+                font-size="13"
+                font-family="sans-serif"
+            >Python · 3.8%</text>
         </g>
         
         <g class="legend-item"
            transform="translate(520, 310)">
+            <rect
+                x="0"
+                y="-10"
+                width="14"
+                height="14"
+                rx="3"
+                fill="#654FF0"
+            />
+            <text
+                x="24"
+                y="2"
+                fill="#f0f6fc"
+                font-size="13"
+                font-family="sans-serif"
+            >WebAssembly · 0.7%</text>
+        </g>
+        
+        <g class="legend-item"
+           transform="translate(520, 340)">
             <rect
                 x="0"
                 y="-10"
@@ -972,7 +1073,7 @@
         </g>
         
         <g class="legend-item"
-           transform="translate(520, 340)">
+           transform="translate(520, 370)">
             <rect
                 x="0"
                 y="-10"
@@ -991,7 +1092,7 @@
         </g>
         
         <g class="legend-item"
-           transform="translate(520, 370)">
+           transform="translate(520, 400)">
             <rect
                 x="0"
                 y="-10"
