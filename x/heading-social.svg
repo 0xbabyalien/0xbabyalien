@@ -11,7 +11,31 @@
   <rect x="0" y="0" width="800" height="44" rx="8"
         fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 
-  <text x="14" y="29" font-size="20">👩‍🚀</text>
+  <!-- Gradient astronaut icon -->
+  <g fill="none" stroke="url(#social-grad)" stroke-width="1.7"
+     stroke-linecap="round" stroke-linejoin="round">
+    <!-- Helmet -->
+    <path d="M15 23
+             C15 15 19 10 25 10
+             C31 10 34 15 34 22
+             L34 27
+             C34 30 31 32 28 32
+             H21
+             C17 32 15 29 15 26 Z"/>
+    <!-- Visor -->
+    <path d="M18 20
+             C18 16 21 14 25 14
+             C29 14 31 17 31 21
+             L31 25
+             C31 27 29 28 26 28
+             H22
+             C19 28 18 26 18 24 Z"/>
+    <!-- Helmet details -->
+    <path d="M15 22 L12 23 L12 27 L16 28"/>
+    <path d="M33 22 L36 23 L36 27 L32 28"/>
+    <!-- Neck / suit -->
+    <path d="M21 32 L20 35 H30 L29 32"/>
+  </g>
 
   <text x="44" y="27" fill="#e6edf3"
         font-family="monospace, sans-serif"
