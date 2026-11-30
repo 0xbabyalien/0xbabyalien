@@ -178,7 +178,7 @@ $\color{#594236}{\textsf{Updated 2026-11-30 14:51 UTC}}$
   <source media="(prefers-color-scheme: light)" srcset="x/banner1-babyalien-svg-1500x500.svg">
   <img src="x/banner1-babyalien-svg-1500x500.svg" width="100%" alt="Banner1 — 0xbabyalien">
 </picture><br><br>
-  <h2>🏷 Repository</h2>
+  <h2>Repository</h2>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="x/heading-repository.svg">
     <source media="(prefers-color-scheme: light)" srcset="x/heading-repository.svg">
