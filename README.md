@@ -178,38 +178,66 @@ $\color{#594236}{\textsf{Updated 2026-11-30 14:51 UTC}}$
   <source media="(prefers-color-scheme: light)" srcset="x/banner1-babyalien-svg-1500x500.svg">
   <img src="x/banner1-babyalien-svg-1500x500.svg" width="100%" alt="Banner1 — 0xbabyalien">
 </picture><br><br>
+  <details>
+  <summary>📝 Web Templates & Virtual Projects</summary>
+  <br>
+
+  <b>Template Portfolio 001</b><br>
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
+  <a href="https://github.com/0xbabyalien/0x228a/tree/0xBabyAlien/template/portfolio-001"> github </a> —
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/00aadd"/></a>
+  <a href="https://0xbabyalien.vercel.app/template/portfolio-001/"> live demo (vercel) </a> —
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c8ff00"/></a>
+  <a href="https://0xbabyalien.pages.dev/template/portfolio-001/"> live demo (pages) </a>
+  <br><br>
+
+  <b>Virtual Office</b><br>
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
+  <a href="https://github.com/0xbabyalien/virtual-office/"> github </a> —
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
+  <a href="https://0xbabyalien.github.io/virtual-office/"> live demo </a>
+  <br><br>
+</details>
+
 <details>
-  <summary>📝 Template Portfolio</summary><br>
-    <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/github/ffffff"/></a>
-    <a href="https://github.com/0xbabyalien/0x228a/tree/0xBabyAlien/template/portfolio-001" style="text-decoration: none;">
-    github </a>
-     — <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/00aadd" style="text-decoration: none;"/></a>
-    <a href="https://0xbabyalien.vercel.app/template/portfolio-001/" style="text-decoration: none;">
-    live demo </a> - <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c8ff00" style="text-decoration: none;"/></a>
-    <a href="https://0xbabyalien.pages.dev/template/portfolio-001/" style="text-decoration: none;">
-    live demo </a>
+  <summary>👾 Web Games</summary>
+  <br>
+
+  <b>Gangster2D</b><br>
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
+  <a href="https://github.com/0xbabyalien/Gangster2D/"> github </a> —
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
+  <a href="https://0xbabyalien.github.io/Gangster2D/"> live demo </a>
+  <br><br>
 </details>
-  <details>
-   <summary>🧌 Template Projects</summary><br>
-    <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
-    <a href="https://github.com/0xbabyalien/virtual-office"> github </a>  —  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
-    <a href="https://0xbabyalien.github.io/virtual-office/"> live demo </a> 
-    <br><br>
+
+<details>
+  <summary>🤖 AI Agents, Crawlers & API Tools</summary>
+  <br>
+
+  <b>AI CLI Log Cat Office</b><br>
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
+  <a href="https://github.com/0xbabyalien/cat-office/"> github </a> —
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
+  <a href="https://0xbabyalien.github.io/cat-office/"> live demo </a>
+  <br><br>
+
+  <b>Sandbox Crawler — AI Agent Skills Indexer</b><br>
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
+  <a href="https://github.com/0xbabyalien/sandbox-crawler/"> github </a> —
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
+  <a href="https://0xbabyalien.github.io/sandbox-crawler/"> live demo </a>
+  <br><br>
+
+  <b>Free AI API Finder — Open-Source AI Endpoint Discovery</b><br>
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
+  <a href="https://github.com/0xbabyalien/free-ai-api-finder/"> github </a> —
+  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
+  <a href="https://0xbabyalien.github.io/free-ai-api-finder/"> live demo </a>
+  <br><br>
+
 </details>
-  <details>
-    <summary>👾 Game Gangster2D</summary><br>
-    <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
-    <a href="https://github.com/0xbabyalien/Gangster2D"> github </a>  —  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
-    <a href="https://0xbabyalien.github.io/Gangster2D/"> live demo </a> 
-    <br><br>
-  </details>
-  <details>
-    <summary>🤖 AI CLI Log Cat Office</summary><br>
-    <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
-    <a href="https://github.com/0xbabyalien/cat-office/"> github </a>  —  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
-    <a href="https://0xbabyalien.github.io/cat-office/"> live demo </a> 
-    <br><br>
-  </details>
+
 <br>
 <h2>📊 Stats</h2>
 <picture>
