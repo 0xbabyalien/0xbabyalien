@@ -203,6 +203,13 @@ $\color{#594236}{\textsf{Updated 2026-11-30 03:54 UTC}}$
     <a href="https://0xbabyalien.github.io/Gangster2D/"> live demo </a> 
     <br><br>
   </details>
+  <details>
+    <summary>🤖 AI CLI Log Cat Office</summary><br>
+    <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/git/888888"/></a>
+    <a href="https://github.com/0xbabyalien/cat-office/"> github </a>  —  <a href="#"><img height="15" width="15" src="https://cdn.simpleicons.org/files/c5ff88"/></a>
+    <a href="https://0xbabyalien.github.io/cat-office/"> live demo </a> 
+    <br><br>
+  </details>
 <br>
 <h2>📊 Stats</h2>
 <picture>
