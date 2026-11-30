@@ -138,8 +138,12 @@ $\color{#594236}{\textsf{Updated 2026-11-30 14:51 UTC}}$
 
 <br>
 <br>
-<h2>☕ Coffee</h2>
-<br/>
+<h2>Coffee</h2>
+ <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="x/heading-coffee.svg">
+    <source media="(prefers-color-scheme: light)" srcset="x/heading-coffee.svg">
+    <img src="x/heading-coffee.svg" width="100%" alt="Coffee Section">
+  </picture><br><br>
 <a href="https://buymeacoffee.com/0xbabyalien">
   <img src="https://img.shields.io/badge/​Give_coffee-%23000000.svg?style=for-the-badge&logo=buymeacoffee&logoColor=yellow" alt="BuyMeACoffee">
 </a>
@@ -183,7 +187,7 @@ $\color{#594236}{\textsf{Updated 2026-11-30 14:51 UTC}}$
     <source media="(prefers-color-scheme: dark)" srcset="x/heading-repository.svg">
     <source media="(prefers-color-scheme: light)" srcset="x/heading-repository.svg">
     <img src="x/heading-repository.svg" width="100%" alt="Repository Section">
-  </picture>
+  </picture><br><br>
   <details>
   <summary>📝 Web Templates & Virtual Projects</summary>
   <br>
