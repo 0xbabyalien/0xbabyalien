@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0xbabyalien</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #BBalien {
+    margin: 0;
+    padding: 8px;
+    background: #000;
+    font-family: "Courier New", Consolas, monospace;
+    font-weight: bold;
+    white-space: pre;
+    letter-spacing: 0;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  .d0 { color: #4a2c17; }
+  .d1 { color: #5a3820; }
+  .d2 { color: #6b4226; }
+
+  .l0 { color: #d08f55; }
+  .l1 { color: #e3a468; }
+  .l2 { color: #f5bd85; }
+</style>
+</head>
+<body>
+
+<pre id="BBalien" align="center"></pre>
+
+<script>
+(function () {
+  const TEXT = "0xbabyalien";
+  const COLS = 90;   
+  const ROWS = 14;    
+  const pre  = document.getElementById("BBalien");
+
+  function render() {
+    
+    const avail = Math.min(window.innerWidth, 1200) - 32;
+    const fs = Math.max(3, Math.min(10, avail / (COLS * 0.6)));
+    pre.style.fontSize   = fs + "px";
+    pre.style.lineHeight = fs + "px";
+
+    pre.innerHTML = "<span>" + "0".repeat(100) + "</span>";
+    const cw = pre.firstChild.getBoundingClientRect().width / 100;
+    const ch = fs;
+
+    const cv  = document.createElement("canvas");
+    cv.width  = COLS;
+    cv.height = ROWS;
+    const ctx = cv.getContext("2d", { willReadFrequently: true });
+    ctx.fillStyle = "#000";
+    ctx.fillRect(0, 0, COLS, ROWS);
+
+    ctx.save();
+    ctx.scale(1 / cw, 1 / ch);
+    const W = COLS * cw, H = ROWS * ch;
+
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    let size = H * 0.8;
+    do {
+      ctx.font = "bold " + size + 'px "Arial Black", Arial, Helvetica, sans-serif';
+      if (ctx.measureText(TEXT).width <= W * 0.94) break;
+      size -= 2;
+    } while (size > 4);
+
+    ctx.fillStyle = "#fff";
+    ctx.strokeStyle = "#fff";
+    ctx.lineWidth = size * 0.03;
+    ctx.fillText(TEXT, W / 2, H / 2);
+    ctx.strokeText(TEXT, W / 2, H / 2);
+    ctx.restore();
+
+    const data = ctx.getImageData(0, 0, COLS, ROWS).data;
+
+    const rnd = n => Math.floor(Math.random() * n);
+    let html = "";
+    for (let r = 0; r < ROWS; r++) {
+      for (let c = 0; c < COLS; c++) {
+        const v   = data[(r * COLS + c) * 4];      
+        const cls = (v > 110 ? "l" : "d") + rnd(3); 
+        html += '<b class="' + cls + '">' + rnd(2) + "</b>";
+      }
+      html += "\n";
+    }
+    pre.innerHTML = html;
+  }
+
+  render();
+
+  let t;
+  window.addEventListener("resize", function () {
+    clearTimeout(t);
+    t = setTimeout(render, 150);
+  });
+})();
+</script>
+
+</body>
+</html>
