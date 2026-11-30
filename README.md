@@ -179,6 +179,11 @@ $\color{#594236}{\textsf{Updated 2026-11-30 14:51 UTC}}$
   <img src="x/banner1-babyalien-svg-1500x500.svg" width="100%" alt="Banner1 — 0xbabyalien">
 </picture><br><br>
   <h2>🏷 Repository</h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="x/heading-repository.svg">
+    <source media="(prefers-color-scheme: light)" srcset="x/heading-repository.svg">
+    <img src="x/heading-repository.svg" width="100%" alt="Repository Section">
+  </picture>
   <details>
   <summary>📝 Web Templates & Virtual Projects</summary>
   <br>
