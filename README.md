@@ -12,7 +12,12 @@ $\color{#594236}{\textsf{Updated 2026-11-30 14:51 UTC}}$
 <!-- MARKER_END -->
 </div>
 <hr class="cyberpunk glitched" />
-<h2>👩‍🚀 Social</h2><br/>
+<h2>Social</h2>
+ <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="x/heading-social.svg">
+    <source media="(prefers-color-scheme: light)" srcset="x/heading-social.svg">
+    <img src="x/heading-social.svg" width="100%" alt="Social Section">
+  </picture><br><br>
 <a href="https://github.com/0xbabyalien">
   <img src="https://img.shields.io/badge/Github-%23000000.svg?style=for-the-badge&logo=Github&logoColor=white" alt="Github">
 </a>
@@ -239,7 +244,12 @@ $\color{#594236}{\textsf{Updated 2026-11-30 14:51 UTC}}$
   <br><br>
 </details>
 <br>
-<h2>📊 Stats</h2>
+<h2>Stats</h2>
+   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="x/heading-stats.svg">
+    <source media="(prefers-color-scheme: light)" srcset="x/heading-stats.svg">
+    <img src="x/heading-stats.svg" width="100%" alt="Stats Section">
+  </picture><br><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/github-contribution-grid-snake.svg" />
