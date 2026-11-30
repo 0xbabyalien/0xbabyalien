@@ -1,0 +1,50 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 44" width="800" height="44">
+  <defs>
+    <linearGradient id="social-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#a371f7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="44" rx="8"
+        fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <text x="14" y="29" font-size="20">👩‍🚀</text>
+
+  <text x="44" y="27" fill="#e6edf3"
+        font-family="monospace, sans-serif"
+        font-size="13" letter-spacing="1.5">
+    SOCIAL // WEB2 • WEB3
+  </text>
+
+  <g class="color-dots">
+    <circle cx="548" cy="22" r="2.2"/>
+    <circle cx="584" cy="22" r="2.2"/>
+    <circle cx="620" cy="22" r="2.2"/>
+    <circle cx="656" cy="22" r="2.2"/>
+    <circle cx="692" cy="22" r="2.2"/>
+    <circle cx="728" cy="22" r="2.2"/>
+    <circle cx="764" cy="22" r="2.2"/>
+  </g>
+
+  <style>
+    .color-dots circle {
+      fill: #00f0ff;
+      animation: colorChange 2.1s ease-in-out infinite;
+    }
+    .color-dots circle:nth-child(2) { animation-delay: .3s; }
+    .color-dots circle:nth-child(3) { animation-delay: .6s; }
+    .color-dots circle:nth-child(4) { animation-delay: .9s; }
+    .color-dots circle:nth-child(5) { animation-delay: 1.2s; }
+    .color-dots circle:nth-child(6) { animation-delay: 1.5s; }
+    .color-dots circle:nth-child(7) { animation-delay: 1.8s; }
+
+    @keyframes colorChange {
+      0%, 100% { fill: #00f0ff; }
+      33% { fill: #a371f7; }
+      66% { fill: #ff2a85; }
+    }
+  </style>
+</svg>
