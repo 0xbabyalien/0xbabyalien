@@ -234,7 +234,7 @@ $\color{#594236}{\textsf{Updated 2026-11-30 03:54 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">If you carry joy in your heart, you can heal any moment.</font><br/>— <font color="#808080">Neale Donald Walsch</font></center>
+<center><font color="#0c7ec9">Until we can manage time, we can manage nothing else.</font><br/>— <font color="#808080">Peter Drucker</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
