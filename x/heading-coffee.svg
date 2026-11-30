@@ -1,0 +1,59 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 44" width="800" height="44">
+  <defs>
+    <linearGradient id="coffee-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#a371f7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="44" rx="8"
+        fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Coffee cup icon -->
+  <path d="M14 17 H29 V27 Q29 31 25 31 H18 Q14 31 14 27 Z"
+        fill="none" stroke="url(#coffee-grad)" stroke-width="1.8"
+        stroke-linejoin="round"/>
+  <path d="M29 19 H31 Q35 19 35 23 Q35 27 29 27"
+        fill="none" stroke="url(#coffee-grad)" stroke-width="1.8"/>
+  <path d="M18 13 Q16 10 19 8 M24 13 Q22 10 25 8"
+        fill="none" stroke="url(#coffee-grad)" stroke-width="1.5"
+        stroke-linecap="round"/>
+
+  <text x="44" y="27" fill="#e6edf3"
+        font-family="monospace, sans-serif"
+        font-size="13" letter-spacing="1.5">
+    COFFEE // GIVE • SUPPORT • TIP • SPONSORS
+  </text>
+
+  <!-- Stationary color-changing dots -->
+  <g class="color-dots">
+    <circle cx="548" cy="22" r="2.2"/>
+    <circle cx="584" cy="22" r="2.2"/>
+    <circle cx="620" cy="22" r="2.2"/>
+    <circle cx="656" cy="22" r="2.2"/>
+    <circle cx="692" cy="22" r="2.2"/>
+    <circle cx="728" cy="22" r="2.2"/>
+    <circle cx="764" cy="22" r="2.2"/>
+  </g>
+
+  <style>
+    .color-dots circle {
+      fill: #00f0ff;
+      animation: colorChange 2.1s ease-in-out infinite;
+    }
+    .color-dots circle:nth-child(2) { animation-delay: .3s; }
+    .color-dots circle:nth-child(3) { animation-delay: .6s; }
+    .color-dots circle:nth-child(4) { animation-delay: .9s; }
+    .color-dots circle:nth-child(5) { animation-delay: 1.2s; }
+    .color-dots circle:nth-child(6) { animation-delay: 1.5s; }
+    .color-dots circle:nth-child(7) { animation-delay: 1.8s; }
+
+    @keyframes colorChange {
+      0%, 100% { fill: #00f0ff; }
+      33% { fill: #a371f7; }
+      66% { fill: #ff2a85; }
+    }
+  </style>
+</svg>
