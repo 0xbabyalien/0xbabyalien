@@ -11,7 +11,15 @@
   <rect x="0" y="0" width="800" height="44" rx="8"
         fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 
-  <text x="14" y="29" font-size="20">📊</text>
+  <!-- Gradient chart icon -->
+  <rect x="14" y="10" width="21" height="23" rx="3"
+        fill="none" stroke="url(#stats-grad)" stroke-width="1.7"/>
+  <path d="M18 28 V23 M23 28 V18 M28 28 V14"
+        fill="none" stroke="url(#stats-grad)" stroke-width="2"
+        stroke-linecap="round"/>
+  <path d="M17 29 H31"
+        fill="none" stroke="url(#stats-grad)" stroke-width="1.5"
+        stroke-linecap="round"/>
 
   <text x="44" y="27" fill="#e6edf3"
         font-family="monospace, sans-serif"
@@ -19,6 +27,7 @@
     STATS // ACTIVITY • CONTRIBUTIONS • LANGUAGE
   </text>
 
+  <!-- Stationary color-changing dots -->
   <g class="color-dots">
     <circle cx="548" cy="22" r="2.2"/>
     <circle cx="584" cy="22" r="2.2"/>
