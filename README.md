@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-01 05:27 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Until we can manage time, we can manage nothing else.</font><br/>— <font color="#808080">Peter Drucker</font></center>
+<center><font color="#0c7ec9">The secret of success lies not in doing your own work, but in recognizing the right man to do it.</font><br/>— <font color="#808080">Andrew Carnegie</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
