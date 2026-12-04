@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-04 12:41 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">The most wasted day of all is that on which we have not laughed.</font><br/>— <font color="#808080">Nicolas Chamfort</font></center>
+<center><font color="#0c7ec9">Friendship is one of the most tangible things in a world which offers fewer and fewer supports.</font><br/>— <font color="#808080">Kenneth Branagh</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
