@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-06 02:55 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Living a life that has a greater purpose and living up to it is the ultimate degree that we should strive for.</font><br/>— <font color="#808080">Gurbaksh Chahal</font></center>
+<center><font color="#0c7ec9">Don't seek, don't search, don't ask, don't knock, don't demand - relax.</font><br/>— <font color="#808080">Osho</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
