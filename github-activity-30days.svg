@@ -25,43 +25,43 @@
 <line x1="32" x2="588" y1="109.3" y2="109.3" class="g"/><text x="26" y="112.3" class="t" text-anchor="end">25</text>
 <line x1="32" x2="588" y1="74.7" y2="74.7" class="g"/><text x="26" y="77.7" class="t" text-anchor="end">50</text>
 <line x1="32" x2="588" y1="40.0" y2="40.0" class="g"/><text x="26" y="43.0" class="t" text-anchor="end">75</text>
-<polygon points="32,144 32.0,144.0 51.2,144.0 70.3,45.5 89.5,132.9 108.7,87.1 127.9,81.6 147.0,119.0 166.2,119.0 185.4,98.2 204.6,116.3 223.7,127.4 242.9,121.8 262.1,92.7 281.2,56.6 300.4,137.1 319.6,110.7 338.8,121.8 357.9,113.5 377.1,144.0 396.3,144.0 415.4,67.7 434.6,127.4 453.8,144.0 473.0,84.4 492.1,105.2 511.3,96.9 530.5,109.3 549.7,135.7 568.8,119.0 588.0,121.8 588,144" class="a"/>
-<polyline points="32.0,144.0 51.2,144.0 70.3,45.5 89.5,132.9 108.7,87.1 127.9,81.6 147.0,119.0 166.2,119.0 185.4,98.2 204.6,116.3 223.7,127.4 242.9,121.8 262.1,92.7 281.2,56.6 300.4,137.1 319.6,110.7 338.8,121.8 357.9,113.5 377.1,144.0 396.3,144.0 415.4,67.7 434.6,127.4 453.8,144.0 473.0,84.4 492.1,105.2 511.3,96.9 530.5,109.3 549.7,135.7 568.8,119.0 588.0,121.8" class="ln"/>
-<circle cx="32.0" cy="144.0" r="2.5" class="d"><title>Nov 07: 0 contributions</title></circle>
-<circle cx="51.2" cy="144.0" r="2.5" class="d"><title>Nov 08: 0 contributions</title></circle>
-<circle cx="70.3" cy="45.5" r="2.5" class="d"><title>Nov 09: 71 contributions</title></circle>
-<circle cx="89.5" cy="132.9" r="2.5" class="d"><title>Nov 10: 8 contributions</title></circle>
-<circle cx="108.7" cy="87.1" r="2.5" class="d"><title>Nov 11: 41 contributions</title></circle>
-<circle cx="127.9" cy="81.6" r="2.5" class="d"><title>Nov 12: 45 contributions</title></circle>
-<circle cx="147.0" cy="119.0" r="2.5" class="d"><title>Nov 13: 18 contributions</title></circle>
-<circle cx="166.2" cy="119.0" r="2.5" class="d"><title>Nov 14: 18 contributions</title></circle>
-<circle cx="185.4" cy="98.2" r="2.5" class="d"><title>Nov 15: 33 contributions</title></circle>
-<circle cx="204.6" cy="116.3" r="2.5" class="d"><title>Nov 16: 20 contributions</title></circle>
-<circle cx="223.7" cy="127.4" r="2.5" class="d"><title>Nov 17: 12 contributions</title></circle>
-<circle cx="242.9" cy="121.8" r="2.5" class="d"><title>Nov 18: 16 contributions</title></circle>
-<circle cx="262.1" cy="92.7" r="2.5" class="d"><title>Nov 19: 37 contributions</title></circle>
-<circle cx="281.2" cy="56.6" r="2.5" class="d"><title>Nov 20: 63 contributions</title></circle>
-<circle cx="300.4" cy="137.1" r="2.5" class="d"><title>Nov 21: 5 contributions</title></circle>
-<circle cx="319.6" cy="110.7" r="2.5" class="d"><title>Nov 22: 24 contributions</title></circle>
-<circle cx="338.8" cy="121.8" r="2.5" class="d"><title>Nov 23: 16 contributions</title></circle>
-<circle cx="357.9" cy="113.5" r="2.5" class="d"><title>Nov 24: 22 contributions</title></circle>
-<circle cx="377.1" cy="144.0" r="2.5" class="d"><title>Nov 25: 0 contributions</title></circle>
-<circle cx="396.3" cy="144.0" r="2.5" class="d"><title>Nov 26: 0 contributions</title></circle>
-<circle cx="415.4" cy="67.7" r="2.5" class="d"><title>Nov 27: 55 contributions</title></circle>
-<circle cx="434.6" cy="127.4" r="2.5" class="d"><title>Nov 28: 12 contributions</title></circle>
-<circle cx="453.8" cy="144.0" r="2.5" class="d"><title>Nov 29: 0 contributions</title></circle>
-<circle cx="473.0" cy="84.4" r="2.5" class="d"><title>Nov 30: 43 contributions</title></circle>
-<circle cx="492.1" cy="105.2" r="2.5" class="d"><title>Dec 01: 28 contributions</title></circle>
-<circle cx="511.3" cy="96.9" r="2.5" class="d"><title>Dec 02: 34 contributions</title></circle>
-<circle cx="530.5" cy="109.3" r="2.5" class="d"><title>Dec 03: 25 contributions</title></circle>
-<circle cx="549.7" cy="135.7" r="2.5" class="d"><title>Dec 04: 6 contributions</title></circle>
-<circle cx="568.8" cy="119.0" r="2.5" class="d"><title>Dec 05: 18 contributions</title></circle>
-<circle cx="588.0" cy="121.8" r="2.5" class="d"><title>Dec 06: 16 contributions</title></circle>
-<text x="32.0" y="162" class="t" text-anchor="middle">Nov 07</text>
-<text x="127.9" y="162" class="t" text-anchor="middle">Nov 12</text>
-<text x="223.7" y="162" class="t" text-anchor="middle">Nov 17</text>
-<text x="319.6" y="162" class="t" text-anchor="middle">Nov 22</text>
-<text x="415.4" y="162" class="t" text-anchor="middle">Nov 27</text>
-<text x="511.3" y="162" class="t" text-anchor="middle">Dec 02</text>
-<text x="588.0" y="162" class="t" text-anchor="middle">Dec 06</text>
+<polygon points="32,144 32.0,144.0 51.2,45.5 70.3,132.9 89.5,87.1 108.7,81.6 127.9,119.0 147.0,119.0 166.2,98.2 185.4,116.3 204.6,127.4 223.7,121.8 242.9,92.7 262.1,56.6 281.2,137.1 300.4,110.7 319.6,121.8 338.8,113.5 357.9,144.0 377.1,144.0 396.3,67.7 415.4,127.4 434.6,144.0 453.8,84.4 473.0,105.2 492.1,96.9 511.3,109.3 530.5,135.7 549.7,119.0 568.8,121.8 588.0,144.0 588,144" class="a"/>
+<polyline points="32.0,144.0 51.2,45.5 70.3,132.9 89.5,87.1 108.7,81.6 127.9,119.0 147.0,119.0 166.2,98.2 185.4,116.3 204.6,127.4 223.7,121.8 242.9,92.7 262.1,56.6 281.2,137.1 300.4,110.7 319.6,121.8 338.8,113.5 357.9,144.0 377.1,144.0 396.3,67.7 415.4,127.4 434.6,144.0 453.8,84.4 473.0,105.2 492.1,96.9 511.3,109.3 530.5,135.7 549.7,119.0 568.8,121.8 588.0,144.0" class="ln"/>
+<circle cx="32.0" cy="144.0" r="2.5" class="d"><title>Nov 08: 0 contributions</title></circle>
+<circle cx="51.2" cy="45.5" r="2.5" class="d"><title>Nov 09: 71 contributions</title></circle>
+<circle cx="70.3" cy="132.9" r="2.5" class="d"><title>Nov 10: 8 contributions</title></circle>
+<circle cx="89.5" cy="87.1" r="2.5" class="d"><title>Nov 11: 41 contributions</title></circle>
+<circle cx="108.7" cy="81.6" r="2.5" class="d"><title>Nov 12: 45 contributions</title></circle>
+<circle cx="127.9" cy="119.0" r="2.5" class="d"><title>Nov 13: 18 contributions</title></circle>
+<circle cx="147.0" cy="119.0" r="2.5" class="d"><title>Nov 14: 18 contributions</title></circle>
+<circle cx="166.2" cy="98.2" r="2.5" class="d"><title>Nov 15: 33 contributions</title></circle>
+<circle cx="185.4" cy="116.3" r="2.5" class="d"><title>Nov 16: 20 contributions</title></circle>
+<circle cx="204.6" cy="127.4" r="2.5" class="d"><title>Nov 17: 12 contributions</title></circle>
+<circle cx="223.7" cy="121.8" r="2.5" class="d"><title>Nov 18: 16 contributions</title></circle>
+<circle cx="242.9" cy="92.7" r="2.5" class="d"><title>Nov 19: 37 contributions</title></circle>
+<circle cx="262.1" cy="56.6" r="2.5" class="d"><title>Nov 20: 63 contributions</title></circle>
+<circle cx="281.2" cy="137.1" r="2.5" class="d"><title>Nov 21: 5 contributions</title></circle>
+<circle cx="300.4" cy="110.7" r="2.5" class="d"><title>Nov 22: 24 contributions</title></circle>
+<circle cx="319.6" cy="121.8" r="2.5" class="d"><title>Nov 23: 16 contributions</title></circle>
+<circle cx="338.8" cy="113.5" r="2.5" class="d"><title>Nov 24: 22 contributions</title></circle>
+<circle cx="357.9" cy="144.0" r="2.5" class="d"><title>Nov 25: 0 contributions</title></circle>
+<circle cx="377.1" cy="144.0" r="2.5" class="d"><title>Nov 26: 0 contributions</title></circle>
+<circle cx="396.3" cy="67.7" r="2.5" class="d"><title>Nov 27: 55 contributions</title></circle>
+<circle cx="415.4" cy="127.4" r="2.5" class="d"><title>Nov 28: 12 contributions</title></circle>
+<circle cx="434.6" cy="144.0" r="2.5" class="d"><title>Nov 29: 0 contributions</title></circle>
+<circle cx="453.8" cy="84.4" r="2.5" class="d"><title>Nov 30: 43 contributions</title></circle>
+<circle cx="473.0" cy="105.2" r="2.5" class="d"><title>Dec 01: 28 contributions</title></circle>
+<circle cx="492.1" cy="96.9" r="2.5" class="d"><title>Dec 02: 34 contributions</title></circle>
+<circle cx="511.3" cy="109.3" r="2.5" class="d"><title>Dec 03: 25 contributions</title></circle>
+<circle cx="530.5" cy="135.7" r="2.5" class="d"><title>Dec 04: 6 contributions</title></circle>
+<circle cx="549.7" cy="119.0" r="2.5" class="d"><title>Dec 05: 18 contributions</title></circle>
+<circle cx="568.8" cy="121.8" r="2.5" class="d"><title>Dec 06: 16 contributions</title></circle>
+<circle cx="588.0" cy="144.0" r="2.5" class="d"><title>Dec 07: 0 contributions</title></circle>
+<text x="32.0" y="162" class="t" text-anchor="middle">Nov 08</text>
+<text x="127.9" y="162" class="t" text-anchor="middle">Nov 13</text>
+<text x="223.7" y="162" class="t" text-anchor="middle">Nov 18</text>
+<text x="319.6" y="162" class="t" text-anchor="middle">Nov 23</text>
+<text x="415.4" y="162" class="t" text-anchor="middle">Nov 28</text>
+<text x="511.3" y="162" class="t" text-anchor="middle">Dec 03</text>
+<text x="588.0" y="162" class="t" text-anchor="middle">Dec 07</text>
 </svg>
