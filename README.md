@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-08 00:16 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Through discipline comes freedom.</font><br/>— <font color="#808080">Aristotle</font></center>
+<center><font color="#0c7ec9">The chief cause of failure and unhappiness is trading what you want most for what you want right now.</font><br/>— <font color="#808080">Zig Ziglar</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
