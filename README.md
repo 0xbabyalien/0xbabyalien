@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-09 07:34 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">The chief cause of failure and unhappiness is trading what you want most for what you want right now.</font><br/>— <font color="#808080">Zig Ziglar</font></center>
+<center><font color="#0c7ec9">Only one thing is ever guaranteed, that is that you will definitely not achieve the goal if you don't take the shot.</font><br/>— <font color="#808080">Wayne Gretzky</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
