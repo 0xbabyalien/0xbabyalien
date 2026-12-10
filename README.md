@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-10 12:42 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Only one thing is ever guaranteed, that is that you will definitely not achieve the goal if you don't take the shot.</font><br/>— <font color="#808080">Wayne Gretzky</font></center>
+<center><font color="#0c7ec9">The greatest discovery of all time is that a person can change their future by merely changing their attitude.</font><br/>— <font color="#808080">Oprah Winfrey</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
