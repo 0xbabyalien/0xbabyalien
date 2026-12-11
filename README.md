@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-11 06:21 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">The greatest discovery of all time is that a person can change their future by merely changing their attitude.</font><br/>— <font color="#808080">Oprah Winfrey</font></center>
+<center><font color="#0c7ec9">Don't listen to the person who has the answers; listen to the person who has the questions.</font><br/>— <font color="#808080">Albert Einstein</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
