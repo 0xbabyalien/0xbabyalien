@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-12 00:06 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Don't listen to the person who has the answers; listen to the person who has the questions.</font><br/>— <font color="#808080">Albert Einstein</font></center>
+<center><font color="#0c7ec9">Always dream and shoot higher than you know you can do. Do not bother just to be better than your contemporaries or predecessors. Try to be better than yourself.</font><br/>— <font color="#808080">William Faulkner</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
