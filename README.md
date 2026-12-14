@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-14 10:25 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Remember the entrance to the sanctuary is inside you.</font><br/>— <font color="#808080">Rumi</font></center>
+<center><font color="#0c7ec9">Be brave to stand for what you believe in even if you stand alone.</font><br/>— <font color="#808080">Roy T. Bennett</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
