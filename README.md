@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-15 08:13 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Be brave to stand for what you believe in even if you stand alone.</font><br/>— <font color="#808080">Roy T. Bennett</font></center>
+<center><font color="#0c7ec9">Faith means believing the unbelievable.</font><br/>— <font color="#808080">Gilbert Chesterton</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
