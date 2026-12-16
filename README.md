@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-16 04:03 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Faith means believing the unbelievable.</font><br/>— <font color="#808080">Gilbert Chesterton</font></center>
+<center><font color="#0c7ec9">When you know what you want, and want it bad enough, you will find a way to get it.</font><br/>— <font color="#808080">Jim Rohn</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
