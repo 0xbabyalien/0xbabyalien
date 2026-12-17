@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-17 02:57 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">When you know what you want, and want it bad enough, you will find a way to get it.</font><br/>— <font color="#808080">Jim Rohn</font></center>
+<center><font color="#0c7ec9">A simple rule in dealing with those who are hard to get along with is to remember that this person is striving to assert his superiority; and you must deal with him from that point of view.</font><br/>— <font color="#808080">Alfred Adler</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
