@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-18 00:08 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">A simple rule in dealing with those who are hard to get along with is to remember that this person is striving to assert his superiority; and you must deal with him from that point of view.</font><br/>— <font color="#808080">Alfred Adler</font></center>
+<center><font color="#0c7ec9">Do one thing every day that scares you.</font><br/>— <font color="#808080">Eleanor Roosevelt</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
