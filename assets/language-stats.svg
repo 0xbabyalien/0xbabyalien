@@ -21,9 +21,9 @@
         @keyframes wipe-pie-0 {
             0%, 3.0000% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
             3.1000% { opacity: 1; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            5.5833% { stroke-dasharray: 148.32 502.65; stroke-dashoffset: 0; opacity: 1; }
-            9.2000% { stroke-dasharray: 148.32 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            12.3000% { stroke-dasharray: 0 502.65; stroke-dashoffset: -148.32; opacity: 1; }
+            5.5833% { stroke-dasharray: 148.13 502.65; stroke-dashoffset: 0; opacity: 1; }
+            9.2000% { stroke-dasharray: 148.13 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+            12.3000% { stroke-dasharray: 0 502.65; stroke-dashoffset: -148.13; opacity: 1; }
             12.4000%, 100% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
         }
         @keyframes text-fade-0 {
@@ -35,9 +35,9 @@
         @keyframes wipe-pie-1 {
             0%, 13.3333% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
             13.4333% { opacity: 1; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            15.9167% { stroke-dasharray: 147.52 502.65; stroke-dashoffset: 0; opacity: 1; }
-            19.5333% { stroke-dasharray: 147.52 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            22.6333% { stroke-dasharray: 0 502.65; stroke-dashoffset: -147.52; opacity: 1; }
+            15.9167% { stroke-dasharray: 147.33 502.65; stroke-dashoffset: 0; opacity: 1; }
+            19.5333% { stroke-dasharray: 147.33 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+            22.6333% { stroke-dasharray: 0 502.65; stroke-dashoffset: -147.33; opacity: 1; }
             22.7333%, 100% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
         }
         @keyframes text-fade-1 {
@@ -49,9 +49,9 @@
         @keyframes wipe-pie-2 {
             0%, 23.6667% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
             23.7667% { opacity: 1; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            26.2500% { stroke-dasharray: 104.35 502.65; stroke-dashoffset: 0; opacity: 1; }
-            29.8667% { stroke-dasharray: 104.35 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            32.9667% { stroke-dasharray: 0 502.65; stroke-dashoffset: -104.35; opacity: 1; }
+            26.2500% { stroke-dasharray: 104.21 502.65; stroke-dashoffset: 0; opacity: 1; }
+            29.8667% { stroke-dasharray: 104.21 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+            32.9667% { stroke-dasharray: 0 502.65; stroke-dashoffset: -104.21; opacity: 1; }
             33.0667%, 100% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
         }
         @keyframes text-fade-2 {
@@ -63,9 +63,9 @@
         @keyframes wipe-pie-3 {
             0%, 34.0000% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
             34.1000% { opacity: 1; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            36.5833% { stroke-dasharray: 43.54 502.65; stroke-dashoffset: 0; opacity: 1; }
-            40.2000% { stroke-dasharray: 43.54 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            43.3000% { stroke-dasharray: 0 502.65; stroke-dashoffset: -43.54; opacity: 1; }
+            36.5833% { stroke-dasharray: 44.13 502.65; stroke-dashoffset: 0; opacity: 1; }
+            40.2000% { stroke-dasharray: 44.13 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+            43.3000% { stroke-dasharray: 0 502.65; stroke-dashoffset: -44.13; opacity: 1; }
             43.4000%, 100% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
         }
         @keyframes text-fade-3 {
@@ -77,9 +77,9 @@
         @keyframes wipe-pie-4 {
             0%, 44.3333% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
             44.4333% { opacity: 1; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            46.9167% { stroke-dasharray: 36.76 502.65; stroke-dashoffset: 0; opacity: 1; }
-            50.5333% { stroke-dasharray: 36.76 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            53.6333% { stroke-dasharray: 0 502.65; stroke-dashoffset: -36.76; opacity: 1; }
+            46.9167% { stroke-dasharray: 36.72 502.65; stroke-dashoffset: 0; opacity: 1; }
+            50.5333% { stroke-dasharray: 36.72 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+            53.6333% { stroke-dasharray: 0 502.65; stroke-dashoffset: -36.72; opacity: 1; }
             53.7333%, 100% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
         }
         @keyframes text-fade-4 {
@@ -91,9 +91,9 @@
         @keyframes wipe-pie-5 {
             0%, 54.6667% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
             54.7667% { opacity: 1; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            57.2500% { stroke-dasharray: 18.30 502.65; stroke-dashoffset: 0; opacity: 1; }
-            60.8667% { stroke-dasharray: 18.30 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-            63.9667% { stroke-dasharray: 0 502.65; stroke-dashoffset: -18.30; opacity: 1; }
+            57.2500% { stroke-dasharray: 18.27 502.65; stroke-dashoffset: 0; opacity: 1; }
+            60.8667% { stroke-dasharray: 18.27 502.65; stroke-dashoffset: 0; opacity: 1; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+            63.9667% { stroke-dasharray: 0 502.65; stroke-dashoffset: -18.27; opacity: 1; }
             64.0667%, 100% { opacity: 0; stroke-dasharray: 0 502.65; stroke-dashoffset: 0; }
         }
         @keyframes text-fade-5 {
@@ -149,56 +149,56 @@
   <rect width="100%" height="100%" class="bg" rx="15" />
   <g id="chart-container">
         <g class="chart-item">
-            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#3178c6" stroke-width="4" stroke-dasharray="292.65 1005.31" stroke-dashoffset="-0.00" class="ring" />
+            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#3178c6" stroke-width="4" stroke-dasharray="292.27 1005.31" stroke-dashoffset="-0.00" class="ring" />
             <circle cx="250" cy="250" r="80" stroke="#3178c6" class="inner-pie" style="transform: rotate(-90.0000deg); animation: wipe-pie-0 8.0s infinite;" />
-            <text x="329.98" y="189.98" class="pie-text" fill="#ffffff" style="animation: text-fade-0 8.0s infinite;">29.5%</text>
+            <text x="329.91" y="189.88" class="pie-text" fill="#ffffff" style="animation: text-fade-0 8.0s infinite;">29.5%</text>
         </g>
         
         <g class="chart-item">
-            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#e34c26" stroke-width="4" stroke-dasharray="291.04 1005.31" stroke-dashoffset="-296.65" class="ring" />
-            <circle cx="250" cy="250" r="80" stroke="#e34c26" class="inner-pie" style="transform: rotate(16.2289deg); animation: wipe-pie-1 8.0s infinite;" />
-            <text x="285.75" y="343.39" class="pie-text" fill="#ffffff" style="animation: text-fade-1 8.0s infinite;">29.3%</text>
+            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#e34c26" stroke-width="4" stroke-dasharray="290.66 1005.31" stroke-dashoffset="-296.27" class="ring" />
+            <circle cx="250" cy="250" r="80" stroke="#e34c26" class="inner-pie" style="transform: rotate(16.0924deg); animation: wipe-pie-1 8.0s infinite;" />
+            <text x="286.08" y="343.26" class="pie-text" fill="#ffffff" style="animation: text-fade-1 8.0s infinite;">29.3%</text>
         </g>
         
         <g class="chart-item">
-            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#f1e05a" stroke-width="4" stroke-dasharray="204.69 1005.31" stroke-dashoffset="-591.68" class="ring" />
-            <circle cx="250" cy="250" r="80" stroke="#f1e05a" class="inner-pie" style="transform: rotate(121.8809deg); animation: wipe-pie-2 8.0s infinite;" />
-            <text x="156.49" y="285.43" class="pie-text" fill="#ffffff" style="animation: text-fade-2 8.0s infinite;">20.8%</text>
+            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#f1e05a" stroke-width="4" stroke-dasharray="204.42 1005.31" stroke-dashoffset="-590.92" class="ring" />
+            <circle cx="250" cy="250" r="80" stroke="#f1e05a" class="inner-pie" style="transform: rotate(121.6085deg); animation: wipe-pie-2 8.0s infinite;" />
+            <text x="156.69" y="285.96" class="pie-text" fill="#ffffff" style="animation: text-fade-2 8.0s infinite;">20.7%</text>
         </g>
         
         <g class="chart-item">
-            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#f34b7d" stroke-width="4" stroke-dasharray="83.09 1005.31" stroke-dashoffset="-800.37" class="ring" />
-            <circle cx="250" cy="250" r="80" stroke="#f34b7d" class="inner-pie" style="transform: rotate(196.6130deg); animation: wipe-pie-3 8.0s infinite;" />
-            <text x="165.39" y="196.70" class="pie-text" fill="#ffffff" style="animation: text-fade-3 8.0s infinite;">8.7%</text>
+            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#f34b7d" stroke-width="4" stroke-dasharray="84.27 1005.31" stroke-dashoffset="-799.35" class="ring" />
+            <circle cx="250" cy="250" r="80" stroke="#f34b7d" class="inner-pie" style="transform: rotate(196.2445deg); animation: wipe-pie-3 8.0s infinite;" />
+            <text x="165.24" y="196.94" class="pie-text" fill="#ffffff" style="animation: text-fade-3 8.0s infinite;">8.8%</text>
         </g>
         
         <g class="chart-item">
-            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#a371f7" stroke-width="4" stroke-dasharray="69.53 1005.31" stroke-dashoffset="-887.46" class="ring" />
-            <circle cx="250" cy="250" r="80" stroke="#a371f7" class="inner-pie" style="transform: rotate(227.7988deg); animation: wipe-pie-4 8.0s infinite;" />
-            <text x="201.46" y="162.57" class="pie-text" fill="#ffffff" style="animation: text-fade-4 8.0s infinite;">7.3%</text>
+            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#a371f7" stroke-width="4" stroke-dasharray="69.43 1005.31" stroke-dashoffset="-887.61" class="ring" />
+            <circle cx="250" cy="250" r="80" stroke="#a371f7" class="inner-pie" style="transform: rotate(227.8530deg); animation: wipe-pie-4 8.0s infinite;" />
+            <text x="201.52" y="162.54" class="pie-text" fill="#ffffff" style="animation: text-fade-4 8.0s infinite;">7.3%</text>
         </g>
         
         <g class="chart-item">
-            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#58a6ff" stroke-width="4" stroke-dasharray="32.59 1005.31" stroke-dashoffset="-960.99" class="ring" />
-            <circle cx="250" cy="250" r="80" stroke="#58a6ff" class="inner-pie" style="transform: rotate(254.1284deg); animation: wipe-pie-5 8.0s infinite;" />
-            <text x="233.80" y="151.32" class="pie-text" fill="#ffffff" style="animation: text-fade-5 8.0s infinite;">3.6%</text>
+            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#58a6ff" stroke-width="4" stroke-dasharray="32.54 1005.31" stroke-dashoffset="-961.04" class="ring" />
+            <circle cx="250" cy="250" r="80" stroke="#58a6ff" class="inner-pie" style="transform: rotate(254.1488deg); animation: wipe-pie-5 8.0s infinite;" />
+            <text x="233.83" y="151.32" class="pie-text" fill="#ffffff" style="animation: text-fade-5 8.0s infinite;">3.6%</text>
         </g>
         
         <g class="chart-item">
-            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#89e051" stroke-width="4" stroke-dasharray="2.52 1005.31" stroke-dashoffset="-997.58" class="ring" />
-            <circle cx="250" cy="250" r="80" stroke="#89e051" class="inner-pie" style="transform: rotate(267.2313deg); animation: wipe-pie-6 8.0s infinite;" />
+            <circle cx="250" cy="250" r="160" fill="transparent" stroke="#89e051" stroke-width="4" stroke-dasharray="2.51 1005.31" stroke-dashoffset="-997.59" class="ring" />
+            <circle cx="250" cy="250" r="80" stroke="#89e051" class="inner-pie" style="transform: rotate(267.2349deg); animation: wipe-pie-6 8.0s infinite;" />
             <text x="247.21" y="150.04" class="pie-text" fill="#ffffff" style="animation: text-fade-6 8.0s infinite;">0.6%</text>
         </g>
         
         <g class="chart-item">
             <circle cx="250" cy="250" r="160" fill="transparent" stroke="#178600" stroke-width="4" stroke-dasharray="0.10 1005.31" stroke-dashoffset="-1004.10" class="ring" />
-            <circle cx="250" cy="250" r="80" stroke="#178600" class="inner-pie" style="transform: rotate(269.5657deg); animation: wipe-pie-7 8.0s infinite;" />
+            <circle cx="250" cy="250" r="80" stroke="#178600" class="inner-pie" style="transform: rotate(269.5663deg); animation: wipe-pie-7 8.0s infinite;" />
             <text x="249.46" y="150.00" class="pie-text" fill="#ffffff" style="animation: text-fade-7 8.0s infinite;">0.1%</text>
         </g>
         
         <g class="chart-item">
             <circle cx="250" cy="250" r="160" fill="transparent" stroke="#d29922" stroke-width="4" stroke-dasharray="0.10 1005.31" stroke-dashoffset="-1004.80" class="ring" />
-            <circle cx="250" cy="250" r="80" stroke="#d29922" class="inner-pie" style="transform: rotate(269.8170deg); animation: wipe-pie-8 8.0s infinite;" />
+            <circle cx="250" cy="250" r="80" stroke="#d29922" class="inner-pie" style="transform: rotate(269.8172deg); animation: wipe-pie-8 8.0s infinite;" />
             <text x="249.84" y="150.00" class="pie-text" fill="#ffffff" style="animation: text-fade-8 8.0s infinite;">0.1%</text>
         </g>
         </g>
@@ -215,12 +215,12 @@
         
         <g class="legend-item" transform="translate(520, 190)">
             <rect x="0" y="-10" width="14" height="14" rx="3" fill="#f1e05a" />
-            <text x="24" y="2" fill="#f0f6fc" font-size="13" font-family="sans-serif">JavaScript · 20.8%</text>
+            <text x="24" y="2" fill="#f0f6fc" font-size="13" font-family="sans-serif">JavaScript · 20.7%</text>
         </g>
         
         <g class="legend-item" transform="translate(520, 220)">
             <rect x="0" y="-10" width="14" height="14" rx="3" fill="#f34b7d" />
-            <text x="24" y="2" fill="#f0f6fc" font-size="13" font-family="sans-serif">C++ · 8.7%</text>
+            <text x="24" y="2" fill="#f0f6fc" font-size="13" font-family="sans-serif">C++ · 8.8%</text>
         </g>
         
         <g class="legend-item" transform="translate(520, 250)">
