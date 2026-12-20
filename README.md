@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-20 00:23 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">You are always your own best guru, your own best teacher, the answers are always inside you.</font><br/>— <font color="#808080">Sathya Sai Baba</font></center>
+<center><font color="#0c7ec9">Everyone has oceans to fly, if they have the heart to do it. Is it reckless? Maybe. But what do dreams know of boundaries.</font><br/>— <font color="#808080">Amelia Earhart</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
