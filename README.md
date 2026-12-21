@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-21 00:06 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Everyone has oceans to fly, if they have the heart to do it. Is it reckless? Maybe. But what do dreams know of boundaries.</font><br/>— <font color="#808080">Amelia Earhart</font></center>
+<center><font color="#0c7ec9">Never put off to tomorrow what you can do to-day.</font><br/>— <font color="#808080">Thomas Jefferson</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
