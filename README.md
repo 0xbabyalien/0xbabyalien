@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-22 05:19 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Never put off to tomorrow what you can do to-day.</font><br/>— <font color="#808080">Thomas Jefferson</font></center>
+<center><font color="#0c7ec9">If a man knows not to which port he sails, no wind is favorable.</font><br/>— <font color="#808080">Seneca</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
