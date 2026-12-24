@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-24 01:06 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">The future depends on what you do today.</font><br/>— <font color="#808080">Mahatma Gandhi</font></center>
+<center><font color="#0c7ec9">The more you give, the more comes back to you.</font><br/>— <font color="#808080">Napoleon Hill</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
