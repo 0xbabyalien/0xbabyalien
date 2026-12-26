@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-26 01:59 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">The harder you work, the harder it is to surrender.</font><br/>— <font color="#808080">Vince Lombardi</font></center>
+<center><font color="#0c7ec9">Trust is built and maintained by many small actions over time.</font><br/>— <font color="#808080">Lolly Daskal</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
