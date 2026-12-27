@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-27 03:59 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">Trust is built and maintained by many small actions over time.</font><br/>— <font color="#808080">Lolly Daskal</font></center>
+<center><font color="#0c7ec9">I am who I am today because of the choices I made yesterday.</font><br/>— <font color="#808080">Eleanor Roosevelt</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
