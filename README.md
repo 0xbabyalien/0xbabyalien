@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-28 01:55 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">I am who I am today because of the choices I made yesterday.</font><br/>— <font color="#808080">Eleanor Roosevelt</font></center>
+<center><font color="#0c7ec9">We are willing to believe anything other than the truth.</font><br/>— <font color="#808080">Carlos Ruiz Zafon</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
