@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-30 01:08 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">If you want to know what God thinks about money just look at the people He gives it to.</font><br/>— <font color="#808080">Alexander Pope</font></center>
+<center><font color="#0c7ec9">As you think, you travel, and as you love, you attract.</font><br/>— <font color="#808080">James Allen</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
