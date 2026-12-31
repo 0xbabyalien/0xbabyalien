@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2026-12-31 03:22 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">As you think, you travel, and as you love, you attract.</font><br/>— <font color="#808080">James Allen</font></center>
+<center><font color="#0c7ec9">Don't explain your philosophy. Embody it.</font><br/>— <font color="#808080">Epictetus</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
