@@ -279,7 +279,7 @@ $\color{#594236}{\textsf{Updated 2027-01-02 04:38 UTC}}$
 <hr class="cyberpunk glitched" />
 <!-- DAILY_QUOTE:START -->
 🗯 Daily Quote :
-<center><font color="#0c7ec9">The more you take responsibility for your past and present, the more you are able to create the future you seek.</font><br/>— <font color="#808080">Celestine Chua</font></center>
+<center><font color="#0c7ec9">Forever is composed of now's.</font><br/>— <font color="#808080">Emily Dickinson</font></center>
 <!-- DAILY_QUOTE:END -->
 <hr class="cyberpunk glitched" />
 
